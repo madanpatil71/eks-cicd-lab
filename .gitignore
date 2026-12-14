@@ -1,0 +1,5 @@
+*.pem
+.env
+*kubeconfig*
+*config
+__pycache__/
